@@ -1,0 +1,5 @@
+{
+  "catalog_uri": "s3://juhokerppola/catalog.json",
+  "catalog_name": "boring",
+  "properties": {}
+}

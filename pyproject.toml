@@ -1,0 +1,12 @@
+[project]
+name = "duckberg-playground"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+requires-python = ">=3.13"
+dependencies = [
+    "boringcatalog>=0.4.0",
+    "boto3>=1.40.70",
+    "duckdb>=1.4.2",
+    "pandas>=2.3.3",
+]
